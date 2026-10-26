@@ -5,7 +5,7 @@
 ## inventoryの書式
 
 `ini`、`yaml`などがある。  
-
+[inventory.yaml](https://github.com/Riliumph/k8s-baremetal-lab/blob/master/inventory.yaml)
 
 ## コマンドについて
 
