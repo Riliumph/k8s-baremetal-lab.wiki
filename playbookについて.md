@@ -76,6 +76,66 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 `changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
 
+### [register](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_variables.html#registering-variables)
+
+registerは実行結果を変数に格納する機能である。  
+ただし、実行結果と言っても単純な成否、ステータスコードではない。
+
+```console
+ok: [control_plane] => {
+    "admin_conf": {
+        "changed": false,
+        "failed": false,
+        "stat": {
+            "atime": 1793759006.4426932,
+            "attr_flags": "",
+            "attributes": [],
+            "block_size": 4096,
+            "blocks": 16,
+            "charset": "unknown",
+            "checksum": "4cf3c6d1d679eae7c7923a18537ee5359a5166cc",
+            "ctime": 1793759006.176638,
+            "dev": 80,
+            "device_type": 0,
+            "executable": false,
+            "exists": true,
+            "gid": 0,
+            "gr_name": "root",
+            "inode": 905013,
+            "isblk": false,
+            "ischr": false,
+            "isdir": false,
+            "isfifo": false,
+            "isgid": false,
+            "islnk": false,
+            "isreg": true,
+            "issock": false,
+            "isuid": false,
+            "mimetype": "unknown",
+            "mode": "0600",
+            "mtime": 1793759006.176638,
+            "nlink": 1,
+            "path": "/etc/kubernetes/admin.conf",
+            "pw_name": "root",
+            "readable": true,
+            "rgrp": false,
+            "roth": false,
+            "rusr": true,
+            "size": 5635,
+            "uid": 0,
+            "version": null,
+            "wgrp": false,
+            "woth": false,
+            "writeable": true,
+            "wusr": true,
+            "xgrp": false,
+            "xoth": false,
+            "xusr": false
+        }
+    }
+}
+```
+
 ### [ansible.builtin.command](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#ansible-builtin-command-module-execute-commands-on-targets)
 
 [ansible.builtin.shell](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module)とは違う。  
