@@ -76,7 +76,7 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 `changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
 
-### [ansible.builtin.command]
+### [ansible.builtin.command](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#ansible-builtin-command-module-execute-commands-on-targets)
 
 #### [create](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#parameter-creates)
 
