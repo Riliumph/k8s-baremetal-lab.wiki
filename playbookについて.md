@@ -66,6 +66,8 @@ handlers:
 
 ## taskの構造
 
+ここで紹介されるキーはモジュールの種類によって何が設定できるかが異なるので注意すること。
+
 ### changed_when
 
 taskは必ず実行され、それが成功しただけで「`changed`」と判定してしまう。  
@@ -74,9 +76,11 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 `changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
 
-### reload
+### [ansible.posix.sysctl](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#ansible-posix-sysctl-module-manage-entries-in-sysctl-conf)
+
+#### [reload](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#parameter-reload)
 
 kernelパラメータを変更した後、kernelのリロードを行う指示。
 
-### [state](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#parameter-state)
+#### [state](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#parameter-state)
 
