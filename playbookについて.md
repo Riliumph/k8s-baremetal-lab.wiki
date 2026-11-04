@@ -63,3 +63,13 @@ handlers:
       name: nginx
       state: restarted
 ```
+
+## taskの構造
+
+### changed_when
+
+taskは必ず実行され、それが成功しただけで「`changed`」と判定してしまう。  
+たとえば、`swapoff -a`はすでに無効化状態であっても成功するため`changed`の判定になる。  
+これは正しく状態を管理できていないし、そのせいで`handler`が誤爆する可能性がある。
+
+`changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
