@@ -76,6 +76,12 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 `changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
 
+### [ansible.builtin.command]
+
+#### [create](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#parameter-creates)
+
+タスク実行後に、このパスにファイルが出来上がっていることが成功の条件となる。
+
 ### [ansible.posix.sysctl](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#ansible-posix-sysctl-module-manage-entries-in-sysctl-conf)
 
 #### [reload](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#parameter-reload)
