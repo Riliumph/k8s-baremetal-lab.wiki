@@ -78,6 +78,11 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 ### [ansible.builtin.command](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#ansible-builtin-command-module-execute-commands-on-targets)
 
+[ansible.builtin.shell](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/shell_module.html#ansible-collections-ansible-builtin-shell-module)とは違う。  
+shellモジュールは当然shellなのでパイプもリダイレクトも行えるし、環境変数は展開できない。  
+対して、commandモジュールは単体のコマンドを実行することに長けている。  
+たとえば、bashやzshなどの使用するshellによって解釈が分かれることもないし、コマンドインジェクションのリスクも低い。安全である。
+
 #### [create](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/command_module.html#parameter-creates)
 
 タスク実行後に、このパスにファイルが出来上がっていることが成功の条件となる。
