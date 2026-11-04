@@ -64,9 +64,9 @@ handlers:
       state: restarted
 ```
 
-## taskの構造
+## taskと名前空間の構造
 
-ここで紹介されるキーは名前空間によって何が設定できるかが異なるので注意すること。
+ここで紹介されるキーは[名前空間](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/index.html#ansible-builtin)によって何が設定できるかが異なるので注意すること。
 
 ### changed_when
 
