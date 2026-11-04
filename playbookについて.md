@@ -77,3 +77,6 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 ### reload
 
 kernelパラメータを変更した後、kernelのリロードを行う指示。
+
+### [state](https://docs.ansible.com/projects/ansible/latest/collections/ansible/posix/sysctl_module.html#parameter-state)
+
