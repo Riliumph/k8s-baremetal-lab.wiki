@@ -68,7 +68,9 @@ handlers:
 
 ここで紹介されるキーは[名前空間](https://docs.ansible.com/projects/ansible/latest/collections/ansible/builtin/index.html#ansible-builtin)によって何が設定できるかが異なるので注意すること。
 
-### changed_when
+### [task](https://docs.ansible.com/projects/ansible/latest/reference_appendices/playbooks_keywords.html#task)
+
+#### changed_when
 
 taskは必ず実行され、それが成功しただけで「`changed`」と判定してしまう。  
 たとえば、`swapoff -a`はすでに無効化状態であっても成功するため`changed`の判定になる。  
@@ -76,7 +78,7 @@ taskは必ず実行され、それが成功しただけで「`changed`」と判�
 
 `changed_when: false`を指定することで、初回だろうが変更されていようが、playbookの結果としては意図的に「変更無し」として見せることができる。
 
-### [register](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_variables.html#registering-variables)
+#### [register](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_variables.html#registering-variables)
 
 registerは実行結果を変数に格納する機能である。  
 ただし、実行結果と言っても単純な成否、ステータスコードではない。
