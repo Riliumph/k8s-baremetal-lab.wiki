@@ -1,0 +1,26 @@
+# k8s-baremetal-labの説明
+
+このリポジトリはvscodeのdevcontainer機能を使って以下の環境で実験するものである。
+
+```bash
+Linux(WSL2)       ... requirement
+└ devcontainer    ... host
+  ├ debian-slim-1 ... guest/target
+  ├ debian-slim-2 ... guest/target
+  └ debian-slim-3 ... guest/target
+```
+
+このリポジトリはdockerを使う都合、前提としてLinux環境を用意する必要がある。  
+その上で、  
+
+- devcontainerコンテナは、開発の基盤環境であり、ユーザーがログイン・コマンド実行するホスト環境である。
+- 各debian-slimコンテナは、ansibleで設定を投入するサーバー群である。
+
+## やりたいこと
+
+ansibleを使って環境を一気に設定することを行う。
+
+> ansibleを使うための環境は前提条件となるので、それらは現実的には手作業になる。  
+> 本環境では物理サーバーも仮想化されているため `node.dockerfile` に記載することで自動化している。
+
+今回投入するソフトウェアはk8sである。
