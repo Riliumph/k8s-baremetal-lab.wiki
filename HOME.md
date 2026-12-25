@@ -24,3 +24,16 @@ ansibleを使って環境を一気に設定することを行う。
 > 本環境では物理サーバーも仮想化されているため `node.dockerfile` に記載することで自動化している。
 
 今回投入するソフトウェアはk8sである。
+
+## 必須環境
+
+devcontainerを使える環境であること。
+
+Linux環境
+- [docker-ceの導入](https://docs.docker.com/engine/install/ubuntu/)
+
+使用するエディタ
+- [VSCode](https://code.visualstudio.com/)
+  - 任意のバージョンは[こちら](https://code.visualstudio.com/updates)
+- 拡張機能
+  - [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
