@@ -13,8 +13,10 @@ Linux(WSL2)       ... requirement
 このリポジトリはdockerを使う都合、前提としてLinux環境を用意する必要がある。  
 その上で、  
 
-- devcontainerコンテナは、開発の基盤環境であり、ユーザーがログイン・コマンド実行するホスト環境である。
-- 各debian-slimコンテナは、ansibleで設定を投入するサーバー群である。
+|container|呼び名|用途|
+|:--:|:--:|:--|
+|devcontainer|control node|ユーザーがログイン・コマンド実行するホスト環境|
+|debian-slims|target node|ansibleで設定を投入するサーバー群|
 
 ## やりたいこと
 
